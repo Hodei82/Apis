@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: Apis2027
+    name: Apis2027v2
     runtime: node
     plan: free
     repo: https://github.com/Hodei82/Apis
