@@ -1,11 +1,13 @@
 services:
-  web:
-    image: nginx:alpine
-    ports:
-      - "8080:80"
-    depends_on:
-      - cache
+  - type: web
+    name: apis2627
+    runtime: node
+    repo: https://github.com/Hodei82/Apis
+    rootDir: Ejemploo1
 
-  cache:
-    image: redis:alpine
-    restart: unless-stopped
+    buildComand: npm install
+    startComand: npm start
+
+    envVars:
+      - key: NODE_ENV
+        value: production
