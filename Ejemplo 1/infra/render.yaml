@@ -1,0 +1,18 @@
+app:
+  name: task-tracker
+  version: 1.4
+  debug: false
+
+server:
+  host: 127.0.0.1
+  port: 8080
+
+features:
+  - notifications
+  - dark-mode
+  - csv-export
+
+database:
+  primary:
+    engine: postgres
+    max_connections: 25
