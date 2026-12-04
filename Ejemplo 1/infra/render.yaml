@@ -1,13 +1,12 @@
 services:
   - type: web
-    name: apis2627
+    name: Apis2027
     runtime: node
+    plan: free
     repo: https://github.com/Hodei82/Apis
-    rootDir: Ejemploo1
-
-    buildComand: npm install
-    startComand: npm start
-
+    rootDir: Ejemplo1
+    buildCommand: npm install
+    startCommand: node index.js
     envVars:
       - key: NODE_ENV
         value: production
