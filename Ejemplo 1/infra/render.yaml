@@ -4,7 +4,7 @@ services:
     runtime: node
     plan: free
     repo: https://github.com/Hodei82/Apis
-    rootDir: Ejemplo1
+    rootDir: Ejemplo 1
     buildCommand: npm install
     startCommand: node index.js
     envVars:
